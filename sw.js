@@ -1,4 +1,4 @@
-const CACHE="coupon-v1";
+const CACHE="coupon-v2";
 const FILES=[
   "./", "./index.html", "./manifest.webmanifest",
   "./fonts/pretendard-sub.woff2", "./fonts/tf02.woff2", "./fonts/tf07.woff2", "./fonts/tf09.woff2",
